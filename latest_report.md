@@ -1,17 +1,17 @@
-# 📊 Paper Trading Report: 2026-12-09
+# 📊 Paper Trading Report: 2026-12-10
 
 ## 💰 Performance
 | Metric | Value |
 | :--- | :--- |
-| **Total Equity** | **$1,737.36** |
-| **ROI (Total)** | `-13.13%` |
-| **Alpha (vs BTC Buy & Hold)** | `+32.11%` |
+| **Total Equity** | **$1,741.83** |
+| **ROI (Total)** | `-12.91%` |
+| **Alpha (vs BTC Buy & Hold)** | `+31.02%` |
 
 ## 💼 Portfolio Composition
 | Asset | Value | Allocation | Details |
 | :--- | :--- | :--- | :--- |
-| 💵 **Cash** | $1,550.45 | **89.2%** | - |
-| 🟠 **Bitcoin** | $186.91 | **10.8%** | `0.003942 BTC` |
+| 💵 **Cash** | $1,550.45 | **89.0%** | - |
+| 🟠 **Bitcoin** | $191.38 | **11.0%** | `0.003942 BTC` |
 | 🔴 **Debt** | $0.00 | 0.0% | Interest: `$0.00` |
 
 ---

@@ -1,6 +1,6 @@
 # Walk-Forward Purged/Embargo Analysis
 
-Generated on: **2026-12-09**
+Generated on: **2026-12-10**
 
 ## Configuration
 - Start date: `2020-01-01`
@@ -58,7 +58,7 @@ Generated on: **2026-12-09**
 | production_legacy_cooldown1 | 34 | +9.08% | +3.08% | 1.009 | -30.37% | 16/34 | 17/34 | 30/34 |
 | legacy_cooldown3_baseline | 34 | +8.58% | +3.41% | 0.972 | -30.37% | 14/34 | 17/34 | 31/34 |
 | legacy_confidence_research | 34 | +5.50% | +2.99% | 1.044 | -17.54% | 12/34 | 23/34 | 34/34 |
-| advanced_adaptive_research | 34 | +0.22% | +0.00% | 0.480 | -13.88% | 12/34 | 14/34 | 34/34 |
+| advanced_adaptive_research | 34 | +0.22% | +0.00% | 0.481 | -13.88% | 12/34 | 14/34 | 34/34 |
 
 ## Walk-Forward Gate Decision
 
@@ -79,8 +79,8 @@ Method: `block`
 | production_vs_buy_and_hold | 4046 | -22.03% | [-39.03%, -4.47%] | 0.9957 | +0.113 | [-0.210, +0.445] | 0.2466 |
 | legacy_confidence_research_vs_production | 4046 | -9.26% | [-16.54%, -2.58%] | 0.9970 | +0.011 | [-0.187, +0.209] | 0.4622 |
 | legacy_confidence_research_vs_buy_and_hold | 4046 | -31.29% | [-51.58%, -10.25%] | 0.9987 | +0.124 | [-0.224, +0.475] | 0.2363 |
-| advanced_adaptive_research_vs_production | 4046 | -24.81% | [-39.28%, -10.89%] | 0.9997 | -0.998 | [-1.650, -0.311] | 0.9983 |
-| advanced_adaptive_research_vs_buy_and_hold | 4046 | -46.84% | [-73.16%, -20.36%] | 0.9997 | -0.885 | [-1.494, -0.272] | 0.9973 |
+| advanced_adaptive_research_vs_production | 4046 | -24.81% | [-39.27%, -10.89%] | 0.9997 | -0.998 | [-1.650, -0.310] | 0.9983 |
+| advanced_adaptive_research_vs_buy_and_hold | 4046 | -46.84% | [-73.15%, -20.36%] | 0.9997 | -0.885 | [-1.494, -0.271] | 0.9973 |
 
 ## Objective Production Gate
 
@@ -93,7 +93,7 @@ Method: `block`
 | Candidate | Delta Return vs Incumbent | Delta Sharpe | Delta Worst DD | p(alpha<=0) vs Incumbent | p(delta_sharpe<=0) vs Incumbent | p(delta_sharpe<=0) vs BnH | Decision |
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: | :--- |
 | legacy_confidence_research | -3.58% | +0.035 | +12.83% | 0.9970 | 0.4622 | 0.2363 | **DO NOT PROMOTE** |
-| advanced_adaptive_research | -8.86% | -0.529 | +16.49% | 0.9997 | 0.9983 | 0.9973 | **DO NOT PROMOTE** |
+| advanced_adaptive_research | -8.86% | -0.528 | +16.49% | 0.9997 | 0.9983 | 0.9973 | **DO NOT PROMOTE** |
 
 ## Notes
 
