@@ -3,15 +3,15 @@
 ## 💰 Performance
 | Metric | Value |
 | :--- | :--- |
-| **Total Equity** | **$1,723.80** |
-| **ROI (Total)** | `-13.81%` |
-| **Alpha (vs BTC Buy & Hold)** | `+35.40%` |
+| **Total Equity** | **$1,724.56** |
+| **ROI (Total)** | `-13.77%` |
+| **Alpha (vs BTC Buy & Hold)** | `+35.22%` |
 
 ## 💼 Portfolio Composition
 | Asset | Value | Allocation | Details |
 | :--- | :--- | :--- | :--- |
 | 💵 **Cash** | $1,550.45 | **89.9%** | - |
-| 🟠 **Bitcoin** | $173.35 | **10.1%** | `0.003942 BTC` |
+| 🟠 **Bitcoin** | $174.11 | **10.1%** | `0.003942 BTC` |
 | 🔴 **Debt** | $0.00 | 0.0% | Interest: `$0.00` |
 
 ---

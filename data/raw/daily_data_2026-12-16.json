@@ -2,11 +2,11 @@
     "timestamp": "2026-12-16T00:00:00",
     "metrics": {
         "btc_price_ema_365": {
-            "current_price": 43976.392568417206,
-            "ema_365": 73076.04256521995,
-            "daily_change_pct": -0.6233777120937587,
-            "weekly_change_pct": -12.788783161562908,
-            "monthly_change_pct": -32.17797491916986
+            "current_price": 44170.19191852297,
+            "ema_365": 73077.10157806205,
+            "daily_change_pct": -0.18543535961135654,
+            "weekly_change_pct": -12.404452475071807,
+            "monthly_change_pct": -31.879090367348727
         },
         "interest_rate": {
             "current_rate": 3.88,

@@ -2,12 +2,12 @@
     "timestamp": "2026-12-16T00:00:00",
     "raw_source": "/home/runner/work/Bitcoin-Quant-Project/Bitcoin-Quant-Project/data/raw/daily_data_2026-12-16.json",
     "market_data": {
-        "current_price": 43976.392568417206,
-        "daily_change_pct": -0.6233777120937587,
-        "weekly_change_pct": -12.788783161562908,
-        "monthly_change_pct": -32.17797491916986,
-        "ema_365": 73076.04256521995,
-        "price_vs_ema_pct": -39.82105348799023
+        "current_price": 44170.19191852297,
+        "daily_change_pct": -0.18543535961135654,
+        "weekly_change_pct": -12.404452475071807,
+        "monthly_change_pct": -31.879090367348727,
+        "ema_365": 73077.10157806205,
+        "price_vs_ema_pct": -39.55672712150507
     },
     "metrics": {
         "mvrv": 1.6982072995452513,
