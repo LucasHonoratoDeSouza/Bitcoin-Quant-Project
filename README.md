@@ -12,10 +12,10 @@ Systematic Bitcoin allocation pipeline with forward testing first, honest backte
 | Metric | Value | Description |
 | :--- | :--- | :--- |
 | **Initial Capital** | `$2,000.00` | Starting Equity (Cash + BTC) |
-| **Current Equity** | `$1,730.60` | Updated from the latest paper trading snapshot |
-| **Alpha vs BTC** | `+33.75%` | Strategy ROI minus BTC buy-and-hold ROI over the same forward-testing window |
-| **Net Profit** | `$-269.40` | **-13.47%** |
-| **Avg. Monthly Return** | `-1.11%` | Projected (30-day) |
+| **Current Equity** | `$1,735.24` | Updated from the latest paper trading snapshot |
+| **Alpha vs BTC** | `+32.63%` | Strategy ROI minus BTC buy-and-hold ROI over the same forward-testing window |
+| **Net Profit** | `$-264.76` | **-13.24%** |
+| **Avg. Monthly Return** | `-1.08%` | Projected (30-day) |
 | **Win Rate** | `27.3%` | 11 trades executed |
 
 > **Status**: Active | Drawdown

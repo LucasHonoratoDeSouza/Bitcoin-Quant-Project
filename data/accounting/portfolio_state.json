@@ -2763,6 +2763,16 @@
             "debt": 0.0,
             "equity": 1730.6,
             "interest_paid": 0.0
+        },
+        {
+            "date": "2026-12-19",
+            "price": 46878.32077948298,
+            "cash": 1550.45,
+            "btc_amount": 0.003941879741358352,
+            "btc_value": 184.79,
+            "debt": 0.0,
+            "equity": 1735.24,
+            "interest_paid": 0.0
         }
     ],
     "last_trade_date": "2026-12-05 00:00:00"
