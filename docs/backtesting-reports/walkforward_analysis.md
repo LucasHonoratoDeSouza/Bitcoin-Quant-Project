@@ -1,6 +1,6 @@
 # Walk-Forward Purged/Embargo Analysis
 
-Generated on: **2026-12-21**
+Generated on: **2026-12-22**
 
 ## Configuration
 - Start date: `2020-01-01`
@@ -57,8 +57,8 @@ Generated on: **2026-12-21**
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | production_legacy_cooldown1 | 34 | +9.08% | +3.08% | 1.009 | -30.37% | 16/34 | 17/34 | 30/34 |
 | legacy_cooldown3_baseline | 34 | +8.58% | +3.41% | 0.972 | -30.37% | 14/34 | 17/34 | 31/34 |
-| legacy_confidence_research | 34 | +5.50% | +2.99% | 1.044 | -17.54% | 12/34 | 23/34 | 34/34 |
-| advanced_adaptive_research | 34 | +0.24% | +0.00% | 0.495 | -13.87% | 12/34 | 14/34 | 34/34 |
+| legacy_confidence_research | 34 | +5.50% | +2.99% | 1.044 | -17.52% | 12/34 | 23/34 | 34/34 |
+| advanced_adaptive_research | 34 | +0.19% | +0.00% | 0.474 | -13.87% | 12/34 | 13/34 | 34/34 |
 
 ## Walk-Forward Gate Decision
 
@@ -77,10 +77,10 @@ Method: `block`
 | :--- | ---: | ---: | :--- | ---: | ---: | :--- | ---: |
 | production_vs_baseline | 4046 | +1.20% | [+0.16%, +2.46%] | 0.0093 | +0.043 | [-0.003, +0.093] | 0.0307 |
 | production_vs_buy_and_hold | 4046 | -22.03% | [-39.03%, -4.47%] | 0.9957 | +0.113 | [-0.210, +0.445] | 0.2466 |
-| legacy_confidence_research_vs_production | 4046 | -9.26% | [-16.54%, -2.58%] | 0.9970 | +0.011 | [-0.187, +0.209] | 0.4622 |
-| legacy_confidence_research_vs_buy_and_hold | 4046 | -31.29% | [-51.58%, -10.25%] | 0.9987 | +0.124 | [-0.224, +0.475] | 0.2363 |
-| advanced_adaptive_research_vs_production | 4046 | -24.76% | [-39.22%, -10.84%] | 0.9997 | -0.991 | [-1.646, -0.306] | 0.9980 |
-| advanced_adaptive_research_vs_buy_and_hold | 4046 | -46.79% | [-73.12%, -20.32%] | 0.9997 | -0.878 | [-1.485, -0.265] | 0.9977 |
+| legacy_confidence_research_vs_production | 4046 | -9.25% | [-16.52%, -2.57%] | 0.9970 | +0.011 | [-0.186, +0.208] | 0.4598 |
+| legacy_confidence_research_vs_buy_and_hold | 4046 | -31.29% | [-51.58%, -10.24%] | 0.9983 | +0.124 | [-0.223, +0.475] | 0.2359 |
+| advanced_adaptive_research_vs_production | 4046 | -24.90% | [-39.31%, -11.14%] | 0.9997 | -1.012 | [-1.657, -0.332] | 0.9983 |
+| advanced_adaptive_research_vs_buy_and_hold | 4046 | -46.93% | [-73.18%, -20.53%] | 0.9997 | -0.899 | [-1.511, -0.285] | 0.9983 |
 
 ## Objective Production Gate
 
@@ -92,8 +92,8 @@ Method: `block`
 
 | Candidate | Delta Return vs Incumbent | Delta Sharpe | Delta Worst DD | p(alpha<=0) vs Incumbent | p(delta_sharpe<=0) vs Incumbent | p(delta_sharpe<=0) vs BnH | Decision |
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: | :--- |
-| legacy_confidence_research | -3.58% | +0.035 | +12.83% | 0.9970 | 0.4622 | 0.2363 | **DO NOT PROMOTE** |
-| advanced_adaptive_research | -8.84% | -0.514 | +16.50% | 0.9997 | 0.9980 | 0.9977 | **DO NOT PROMOTE** |
+| legacy_confidence_research | -3.58% | +0.035 | +12.85% | 0.9970 | 0.4598 | 0.2359 | **DO NOT PROMOTE** |
+| advanced_adaptive_research | -8.89% | -0.535 | +16.50% | 0.9997 | 0.9983 | 0.9983 | **DO NOT PROMOTE** |
 
 ## Notes
 
