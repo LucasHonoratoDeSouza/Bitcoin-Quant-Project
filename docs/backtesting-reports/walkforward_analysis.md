@@ -1,6 +1,6 @@
 # Walk-Forward Purged/Embargo Analysis
 
-Generated on: **2026-12-25**
+Generated on: **2026-12-26**
 
 ## Configuration
 - Start date: `2020-01-01`
@@ -79,8 +79,8 @@ Method: `block`
 | production_vs_buy_and_hold | 4046 | -22.03% | [-39.03%, -4.47%] | 0.9957 | +0.113 | [-0.210, +0.445] | 0.2466 |
 | legacy_confidence_research_vs_production | 4046 | -9.25% | [-16.52%, -2.57%] | 0.9970 | +0.011 | [-0.186, +0.208] | 0.4598 |
 | legacy_confidence_research_vs_buy_and_hold | 4046 | -31.29% | [-51.58%, -10.24%] | 0.9983 | +0.124 | [-0.223, +0.475] | 0.2359 |
-| advanced_adaptive_research_vs_production | 4046 | -24.94% | [-39.35%, -11.16%] | 0.9997 | -1.018 | [-1.665, -0.338] | 0.9983 |
-| advanced_adaptive_research_vs_buy_and_hold | 4046 | -46.97% | [-73.23%, -20.56%] | 0.9997 | -0.904 | [-1.516, -0.289] | 0.9987 |
+| advanced_adaptive_research_vs_production | 4046 | -24.94% | [-39.35%, -11.17%] | 0.9997 | -1.018 | [-1.665, -0.338] | 0.9983 |
+| advanced_adaptive_research_vs_buy_and_hold | 4046 | -46.97% | [-73.22%, -20.56%] | 0.9997 | -0.904 | [-1.516, -0.288] | 0.9987 |
 
 ## Objective Production Gate
 
