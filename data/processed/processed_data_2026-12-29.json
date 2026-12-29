@@ -2,16 +2,16 @@
     "timestamp": "2026-12-29T00:00:00",
     "raw_source": "/home/runner/work/Bitcoin-Quant-Project/Bitcoin-Quant-Project/data/raw/daily_data_2026-12-29.json",
     "market_data": {
-        "current_price": 49009.132086027676,
-        "daily_change_pct": -0.4638413133197125,
-        "weekly_change_pct": 8.920296338078977,
-        "monthly_change_pct": -17.39771491331006,
-        "ema_365": 71474.80804015555,
-        "price_vs_ema_pct": -31.431600266077442
+        "current_price": 47981.84435198081,
+        "daily_change_pct": -2.0555057211233474,
+        "weekly_change_pct": -0.08415346298608699,
+        "monthly_change_pct": -19.98029881612834,
+        "ema_365": 71250.44101248597,
+        "price_vs_ema_pct": -32.657477385196195
     },
     "metrics": {
         "mvrv": 1.6982072995452513,
-        "mvrv_zscore": -1.5625259885182456,
+        "mvrv_zscore": -1.5724472508579785,
         "sopr": 1.0157392973480464,
         "rup": 0.6740089133059286,
         "mayer_multiple": 0.8778007929295834,
@@ -20,10 +20,10 @@
         "m2_yoy": 6.157316700519488,
         "inflation_yoy": 3.732507237058674,
         "funding_rate": null,
-        "realized_vol_30d": 0.880022055691009,
-        "realized_vol_90d": 0.5908226533107751,
-        "momentum_63d": -0.38472228988312396,
-        "drawdown_180d": -0.43146268443442426,
+        "realized_vol_30d": 0.8799227690002885,
+        "realized_vol_90d": 0.5906603665496211,
+        "momentum_63d": -0.3879880306833845,
+        "drawdown_180d": -0.43460296018835254,
         "trend_tscore_90d": -8.0
     },
     "flags": {
