@@ -1,0 +1,45 @@
+{
+    "timestamp": "2026-12-31T00:00:00",
+    "raw_source": "/home/runner/work/Bitcoin-Quant-Project/Bitcoin-Quant-Project/data/raw/daily_data_2026-12-31.json",
+    "market_data": {
+        "current_price": 49218.29058287397,
+        "daily_change_pct": -1.4886046441373397,
+        "weekly_change_pct": 0.03319601304544588,
+        "monthly_change_pct": -17.464430973175794,
+        "ema_365": 71070.35374169101,
+        "price_vs_ema_pct": -30.74708652533169
+    },
+    "metrics": {
+        "mvrv": 1.6982072995452513,
+        "mvrv_zscore": -1.5226465089420724,
+        "sopr": 1.0157392973480464,
+        "rup": 0.6740089133059286,
+        "mayer_multiple": 0.8778007929295834,
+        "fear_and_greed": 19,
+        "interest_rate": 3.88,
+        "m2_yoy": 6.157316700519488,
+        "inflation_yoy": 3.732507237058674,
+        "funding_rate": null,
+        "realized_vol_30d": 0.8936913561537656,
+        "realized_vol_90d": 0.5967280249517904,
+        "momentum_63d": -0.3855089633964802,
+        "drawdown_180d": -0.42336578779600464,
+        "trend_tscore_90d": -8.0
+    },
+    "flags": {
+        "is_accumulation": false,
+        "is_overheated": false,
+        "is_fear_extreme": true,
+        "is_greed_extreme": false,
+        "is_liquidity_good": true,
+        "is_inflation_high": true,
+        "is_inflation_falling": true,
+        "is_bull_trend": false,
+        "is_derivatives_risk": false,
+        "is_volatility_opportunity": false,
+        "is_positive_seasonality": true,
+        "is_high_corr_spx": false,
+        "is_high_corr_gold": false
+    },
+    "market_cycle_phase": "Accumulation"
+}
